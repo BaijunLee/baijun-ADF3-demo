@@ -1,0 +1,19 @@
+{
+	"name": "CosmosDbNoSqlnewSDK",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "CosmosDb",
+		"typeProperties": {
+			"useV3": true,
+			"accountEndpoint": "https://bjcosmosnosql.documents.azure.cn:443/",
+			"database": "vectorDemo",
+			"sideBySideConnectorVersion": "1.0.0.0",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI0YTUyNzZjMi0xMGE1LTRjNWYtYmQxMi0yYTM4Yzc4MWIzYjciLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime1",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

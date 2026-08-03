@@ -1,0 +1,16 @@
+{
+	"name": "CosmosDbNoSqlDefault",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "CosmosDb",
+		"typeProperties": {
+			"connectionString": "AccountEndpoint=https://bjcosmosnosql.documents.azure.cn:443/;Database=vectorDemo;",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiJkNWU5NDZlOS1iYTNjLTQ4MTctOTYzYy1mZWNjODcwY2IwM2EiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntime1",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

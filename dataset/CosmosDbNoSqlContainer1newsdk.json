@@ -1,0 +1,29 @@
+{
+	"name": "CosmosDbNoSqlContainer1newsdk",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "CosmosDbNoSqlnewSDK",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "CosmosDbSqlApiCollection",
+		"schema": {
+			"type": "object",
+			"properties": {
+				"content": {
+					"type": "string"
+				},
+				"embedding": {
+					"type": "array",
+					"items": {
+						"type": "number"
+					}
+				}
+			}
+		},
+		"typeProperties": {
+			"collectionName": "docs"
+		}
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
